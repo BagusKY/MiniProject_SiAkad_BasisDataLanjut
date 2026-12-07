@@ -1,0 +1,1 @@
+<div class="empty-state"><div class="empty-icon"><i class="bi bi-shield-lock"></i></div><h2>Akses tidak diizinkan</h2><p>Akun Anda tidak mempunyai izin untuk membuka halaman ini.</p><a class="btn btn-primary" href="<?= route_url('dashboard') ?>">Kembali ke dashboard</a></div>

@@ -1,0 +1,1 @@
+<div class="empty-state"><div class="empty-icon"><i class="bi bi-compass"></i></div><h2>Halaman tidak ditemukan</h2><p>Halaman yang Anda cari tidak tersedia.</p><a class="btn btn-primary" href="<?= route_url('dashboard') ?>">Kembali ke dashboard</a></div>
